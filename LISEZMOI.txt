@@ -1,0 +1,11 @@
+LEGENDS OF ETERNIA — test en local (hors ligne)
+
+1. Décompressez le zip.
+2. Il faut Node.js (version 18 ou plus) : https://nodejs.org (bouton « LTS »). C'est la seule chose à installer, une fois.
+3. Windows : double-cliquez sur LANCER-WINDOWS.bat
+   Mac / Linux : exécutez LANCER-MAC-LINUX.sh (ou « node server/index.js » dans un terminal)
+4. Le jeu s'ouvre dans le navigateur à l'adresse http://localhost:3000
+   (autres appareils du même Wi-Fi : http://ADRESSE-DE-VOTRE-PC:3000)
+
+Vos personnages sont sauvegardés dans le dossier « data ». Ne le supprimez pas lors d'une mise à jour.
+Sur téléphone seul, ce mode ne fonctionne pas : il faut un ordinateur qui lance le serveur.

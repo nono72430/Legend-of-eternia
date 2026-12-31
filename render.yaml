@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: legends-of-eternia
+    runtime: node
+    plan: free
+    buildCommand: echo "rien à installer"
+    startCommand: node server/index.js
+    envVars:
+      - key: TRUST_PROXY
+        value: "1"
